@@ -1,0 +1,51 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\BSCS-AI(6C)\\PDC\\Assignments\\2_17_2026(Sir_Afrasiab_Assignment_3)_PDC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{00DD7E38-6D8B-4C47-8B86-392758FCA869}|2_17_2026(Sir_Afrasiab_Assignment_3)_PDC\\2_17_2026(Sir_Afrasiab_Assignment_3)_PDC.csproj|f:\\bscs-ai(6c)\\pdc\\assignments\\2_17_2026(sir_afrasiab_assignment_3)_pdc\\2_17_2026(sir_afrasiab_assignment_3)_pdc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00DD7E38-6D8B-4C47-8B86-392758FCA869}|2_17_2026(Sir_Afrasiab_Assignment_3)_PDC\\2_17_2026(Sir_Afrasiab_Assignment_3)_PDC.csproj|solutionrelative:2_17_2026(sir_afrasiab_assignment_3)_pdc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|2_17_2026(Sir_Afrasiab_Assignment_3)_PDC||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "2_17_2026(Sir_Afrasiab_Assignment_3)_PDC",
+              "DocumentMoniker": "F:\\BSCS-AI(6C)\\PDC\\Assignments\\2_17_2026(Sir_Afrasiab_Assignment_3)_PDC\\2_17_2026(Sir_Afrasiab_Assignment_3)_PDC\\2_17_2026(Sir_Afrasiab_Assignment_3)_PDC.csproj",
+              "RelativeDocumentMoniker": "2_17_2026(Sir_Afrasiab_Assignment_3)_PDC\\2_17_2026(Sir_Afrasiab_Assignment_3)_PDC.csproj",
+              "ToolTip": "F:\\BSCS-AI(6C)\\PDC\\Assignments\\2_17_2026(Sir_Afrasiab_Assignment_3)_PDC\\2_17_2026(Sir_Afrasiab_Assignment_3)_PDC\\2_17_2026(Sir_Afrasiab_Assignment_3)_PDC.csproj",
+              "RelativeToolTip": "2_17_2026(Sir_Afrasiab_Assignment_3)_PDC\\2_17_2026(Sir_Afrasiab_Assignment_3)_PDC.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-02-17T16:38:31.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\BSCS-AI(6C)\\PDC\\Assignments\\2_17_2026(Sir_Afrasiab_Assignment_3)_PDC\\2_17_2026(Sir_Afrasiab_Assignment_3)_PDC\\Program.cs",
+              "RelativeDocumentMoniker": "2_17_2026(Sir_Afrasiab_Assignment_3)_PDC\\Program.cs",
+              "ToolTip": "F:\\BSCS-AI(6C)\\PDC\\Assignments\\2_17_2026(Sir_Afrasiab_Assignment_3)_PDC\\2_17_2026(Sir_Afrasiab_Assignment_3)_PDC\\Program.cs",
+              "RelativeToolTip": "2_17_2026(Sir_Afrasiab_Assignment_3)_PDC\\Program.cs",
+              "ViewState": "AgIAAEYAAACAZWZmZmYkwEcAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T14:36:20.065Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

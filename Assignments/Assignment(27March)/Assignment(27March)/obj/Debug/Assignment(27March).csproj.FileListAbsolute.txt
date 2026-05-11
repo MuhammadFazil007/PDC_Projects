@@ -1,0 +1,7 @@
+F:\BSCS-AI(6C)\PDC\Assignments\Assignment(27March)\Assignment(27March)\bin\Debug\Assignment(27March).exe.config
+F:\BSCS-AI(6C)\PDC\Assignments\Assignment(27March)\Assignment(27March)\bin\Debug\Assignment(27March).exe
+F:\BSCS-AI(6C)\PDC\Assignments\Assignment(27March)\Assignment(27March)\bin\Debug\Assignment(27March).pdb
+F:\BSCS-AI(6C)\PDC\Assignments\Assignment(27March)\Assignment(27March)\obj\Debug\Assignment(27March).csproj.AssemblyReference.cache
+F:\BSCS-AI(6C)\PDC\Assignments\Assignment(27March)\Assignment(27March)\obj\Debug\Assignment(27March).csproj.CoreCompileInputs.cache
+F:\BSCS-AI(6C)\PDC\Assignments\Assignment(27March)\Assignment(27March)\obj\Debug\Assignment(27March).exe
+F:\BSCS-AI(6C)\PDC\Assignments\Assignment(27March)\Assignment(27March)\obj\Debug\Assignment(27March).pdb

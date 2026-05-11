@@ -1,0 +1,7 @@
+F:\BSCS-AI(6C)\PDC\Tasks\25_March_2\25_March_2\bin\Debug\25_March_2.exe.config
+F:\BSCS-AI(6C)\PDC\Tasks\25_March_2\25_March_2\bin\Debug\25_March_2.exe
+F:\BSCS-AI(6C)\PDC\Tasks\25_March_2\25_March_2\bin\Debug\25_March_2.pdb
+F:\BSCS-AI(6C)\PDC\Tasks\25_March_2\25_March_2\obj\Debug\25_March_2.csproj.AssemblyReference.cache
+F:\BSCS-AI(6C)\PDC\Tasks\25_March_2\25_March_2\obj\Debug\25_March_2.csproj.CoreCompileInputs.cache
+F:\BSCS-AI(6C)\PDC\Tasks\25_March_2\25_March_2\obj\Debug\25_March_2.exe
+F:\BSCS-AI(6C)\PDC\Tasks\25_March_2\25_March_2\obj\Debug\25_March_2.pdb

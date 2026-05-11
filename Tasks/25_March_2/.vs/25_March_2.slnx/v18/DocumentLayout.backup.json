@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\BSCS-AI(6C)\\PDC\\Tasks\\25_March_2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FD706984-EBB8-4163-8A99-A6711612B37E}|25_March_2\\25_March_2.csproj|f:\\bscs-ai(6c)\\pdc\\tasks\\25_march_2\\25_march_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FD706984-EBB8-4163-8A99-A6711612B37E}|25_March_2\\25_March_2.csproj|solutionrelative:25_march_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\BSCS-AI(6C)\\PDC\\Tasks\\25_March_2\\25_March_2\\Program.cs",
+              "RelativeDocumentMoniker": "25_March_2\\Program.cs",
+              "ToolTip": "F:\\BSCS-AI(6C)\\PDC\\Tasks\\25_March_2\\25_March_2\\Program.cs",
+              "RelativeToolTip": "25_March_2\\Program.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAcwDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T08:13:13.732Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

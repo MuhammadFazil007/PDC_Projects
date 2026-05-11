@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\BSCS-AI(6C)\\PDC\\Tasks\\1_15_2026(Sir_Afrasiab_Task)_PDC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3045383C-CDFF-49D1-AC1A-96AD4CCF6345}|1_15_2026(Sir_Afrasiab_Task)_PDC\\1_15_2026(Sir_Afrasiab_Task)_PDC.csproj|f:\\bscs-ai(6c)\\pdc\\tasks\\1_15_2026(sir_afrasiab_task)_pdc\\1_15_2026(sir_afrasiab_task)_pdc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3045383C-CDFF-49D1-AC1A-96AD4CCF6345}|1_15_2026(Sir_Afrasiab_Task)_PDC\\1_15_2026(Sir_Afrasiab_Task)_PDC.csproj|solutionrelative:1_15_2026(sir_afrasiab_task)_pdc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\BSCS-AI(6C)\\PDC\\Tasks\\1_15_2026(Sir_Afrasiab_Task)_PDC\\1_15_2026(Sir_Afrasiab_Task)_PDC\\Program.cs",
+              "RelativeDocumentMoniker": "1_15_2026(Sir_Afrasiab_Task)_PDC\\Program.cs",
+              "ToolTip": "F:\\BSCS-AI(6C)\\PDC\\Tasks\\1_15_2026(Sir_Afrasiab_Task)_PDC\\1_15_2026(Sir_Afrasiab_Task)_PDC\\Program.cs",
+              "RelativeToolTip": "1_15_2026(Sir_Afrasiab_Task)_PDC\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T03:35:59.615Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

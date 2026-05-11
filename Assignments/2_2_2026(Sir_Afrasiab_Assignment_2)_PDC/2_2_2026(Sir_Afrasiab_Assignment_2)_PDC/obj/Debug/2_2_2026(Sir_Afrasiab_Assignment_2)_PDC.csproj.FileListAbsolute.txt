@@ -1,0 +1,8 @@
+F:\BSCS-AI(6C)\PDC\Assignments\2_2_2026(Sir_Afrasiab_Assignment_2)_PDC\2_2_2026(Sir_Afrasiab_Assignment_2)_PDC\bin\Debug\2_2_2026(Sir_Afrasiab_Assignment_2)_PDC.exe.config
+F:\BSCS-AI(6C)\PDC\Assignments\2_2_2026(Sir_Afrasiab_Assignment_2)_PDC\2_2_2026(Sir_Afrasiab_Assignment_2)_PDC\bin\Debug\2_2_2026(Sir_Afrasiab_Assignment_2)_PDC.exe
+F:\BSCS-AI(6C)\PDC\Assignments\2_2_2026(Sir_Afrasiab_Assignment_2)_PDC\2_2_2026(Sir_Afrasiab_Assignment_2)_PDC\bin\Debug\2_2_2026(Sir_Afrasiab_Assignment_2)_PDC.pdb
+F:\BSCS-AI(6C)\PDC\Assignments\2_2_2026(Sir_Afrasiab_Assignment_2)_PDC\2_2_2026(Sir_Afrasiab_Assignment_2)_PDC\obj\Debug\2_2_2026(Sir_Afrasiab_Assignment_2)_PDC.csproj.AssemblyReference.cache
+F:\BSCS-AI(6C)\PDC\Assignments\2_2_2026(Sir_Afrasiab_Assignment_2)_PDC\2_2_2026(Sir_Afrasiab_Assignment_2)_PDC\obj\Debug\2_2_2026(Sir_Afrasiab_Assignment_2)_PDC.csproj.CoreCompileInputs.cache
+F:\BSCS-AI(6C)\PDC\Assignments\2_2_2026(Sir_Afrasiab_Assignment_2)_PDC\2_2_2026(Sir_Afrasiab_Assignment_2)_PDC\obj\Debug\2_2_2026(Sir_Afrasiab_Assignment_2)_PDC.exe
+F:\BSCS-AI(6C)\PDC\Assignments\2_2_2026(Sir_Afrasiab_Assignment_2)_PDC\2_2_2026(Sir_Afrasiab_Assignment_2)_PDC\obj\Debug\2_2_2026(Sir_Afrasiab_Assignment_2)_PDC.pdb
+F:\BSCS-AI(6C)\PDC\Assignments\2_2_2026(Sir_Afrasiab_Assignment_2)_PDC\2_2_2026(Sir_Afrasiab_Assignment_2)_PDC\obj\Debug\2_2_2026(Sir_Afrasiab_Assignment_2)_PDC.exe.config

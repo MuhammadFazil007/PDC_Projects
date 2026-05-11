@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\BSCS-AI(6C)\\PDC\\Assignments\\Assignment(27March)\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{04A1827F-E551-48A6-A7E1-4B5FE3EFA839}|Assignment(27March)\\Assignment(27March).csproj|f:\\bscs-ai(6c)\\pdc\\assignments\\assignment(27march)\\assignment(27march)\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04A1827F-E551-48A6-A7E1-4B5FE3EFA839}|Assignment(27March)\\Assignment(27March).csproj|solutionrelative:assignment(27march)\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\BSCS-AI(6C)\\PDC\\Assignments\\Assignment(27March)\\Assignment(27March)\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment(27March)\\Program.cs",
+              "ToolTip": "F:\\BSCS-AI(6C)\\PDC\\Assignments\\Assignment(27March)\\Assignment(27March)\\Program.cs",
+              "RelativeToolTip": "Assignment(27March)\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAcGZmZmbmvxEAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T09:40:42.501Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

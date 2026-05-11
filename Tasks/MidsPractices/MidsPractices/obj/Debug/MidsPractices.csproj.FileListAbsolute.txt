@@ -1,0 +1,7 @@
+F:\BSCS-AI(6C)\PDC\Tasks\MidsPractices\MidsPractices\bin\Debug\MidsPractices.exe.config
+F:\BSCS-AI(6C)\PDC\Tasks\MidsPractices\MidsPractices\bin\Debug\MidsPractices.exe
+F:\BSCS-AI(6C)\PDC\Tasks\MidsPractices\MidsPractices\bin\Debug\MidsPractices.pdb
+F:\BSCS-AI(6C)\PDC\Tasks\MidsPractices\MidsPractices\obj\Debug\MidsPractices.csproj.AssemblyReference.cache
+F:\BSCS-AI(6C)\PDC\Tasks\MidsPractices\MidsPractices\obj\Debug\MidsPractices.csproj.CoreCompileInputs.cache
+F:\BSCS-AI(6C)\PDC\Tasks\MidsPractices\MidsPractices\obj\Debug\MidsPractices.exe
+F:\BSCS-AI(6C)\PDC\Tasks\MidsPractices\MidsPractices\obj\Debug\MidsPractices.pdb

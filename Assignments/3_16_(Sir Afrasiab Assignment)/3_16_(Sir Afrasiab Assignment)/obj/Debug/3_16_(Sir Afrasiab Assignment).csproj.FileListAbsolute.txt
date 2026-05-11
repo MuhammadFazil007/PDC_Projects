@@ -1,0 +1,8 @@
+F:\BSCS-AI(6C)\PDC\Assignments\3_16_(Sir Afrasiab Assignment)\3_16_(Sir Afrasiab Assignment)\bin\Debug\3_16_(Sir Afrasiab Assignment).exe.config
+F:\BSCS-AI(6C)\PDC\Assignments\3_16_(Sir Afrasiab Assignment)\3_16_(Sir Afrasiab Assignment)\bin\Debug\3_16_(Sir Afrasiab Assignment).exe
+F:\BSCS-AI(6C)\PDC\Assignments\3_16_(Sir Afrasiab Assignment)\3_16_(Sir Afrasiab Assignment)\bin\Debug\3_16_(Sir Afrasiab Assignment).pdb
+F:\BSCS-AI(6C)\PDC\Assignments\3_16_(Sir Afrasiab Assignment)\3_16_(Sir Afrasiab Assignment)\obj\Debug\3_16_(Sir Afrasiab Assignment).csproj.AssemblyReference.cache
+F:\BSCS-AI(6C)\PDC\Assignments\3_16_(Sir Afrasiab Assignment)\3_16_(Sir Afrasiab Assignment)\obj\Debug\3_16_(Sir Afrasiab Assignment).csproj.CoreCompileInputs.cache
+F:\BSCS-AI(6C)\PDC\Assignments\3_16_(Sir Afrasiab Assignment)\3_16_(Sir Afrasiab Assignment)\obj\Debug\3_16_(Sir Afrasiab Assignment).exe
+F:\BSCS-AI(6C)\PDC\Assignments\3_16_(Sir Afrasiab Assignment)\3_16_(Sir Afrasiab Assignment)\obj\Debug\3_16_(Sir Afrasiab Assignment).pdb
+F:\BSCS-AI(6C)\PDC\Assignments\3_16_(Sir Afrasiab Assignment)\3_16_(Sir Afrasiab Assignment)\obj\Debug\3_16_(Sir Afrasiab Assignment).exe.config

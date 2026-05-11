@@ -1,0 +1,8 @@
+F:\BSCS-AI(6C)\PDC\Tasks\3_9_SirAfrasiab_Task\3_9_SirAfrasiab_Task\bin\Debug\3_9_SirAfrasiab_Task.exe.config
+F:\BSCS-AI(6C)\PDC\Tasks\3_9_SirAfrasiab_Task\3_9_SirAfrasiab_Task\bin\Debug\3_9_SirAfrasiab_Task.exe
+F:\BSCS-AI(6C)\PDC\Tasks\3_9_SirAfrasiab_Task\3_9_SirAfrasiab_Task\bin\Debug\3_9_SirAfrasiab_Task.pdb
+F:\BSCS-AI(6C)\PDC\Tasks\3_9_SirAfrasiab_Task\3_9_SirAfrasiab_Task\obj\Debug\3_9_SirAfrasiab_Task.csproj.AssemblyReference.cache
+F:\BSCS-AI(6C)\PDC\Tasks\3_9_SirAfrasiab_Task\3_9_SirAfrasiab_Task\obj\Debug\3_9_SirAfrasiab_Task.csproj.CoreCompileInputs.cache
+F:\BSCS-AI(6C)\PDC\Tasks\3_9_SirAfrasiab_Task\3_9_SirAfrasiab_Task\obj\Debug\3_9_SirAfrasiab_Task.exe
+F:\BSCS-AI(6C)\PDC\Tasks\3_9_SirAfrasiab_Task\3_9_SirAfrasiab_Task\obj\Debug\3_9_SirAfrasiab_Task.pdb
+F:\BSCS-AI(6C)\PDC\Tasks\3_9_SirAfrasiab_Task\3_9_SirAfrasiab_Task\obj\Debug\3_9_SirAfrasiab_Task.exe.config

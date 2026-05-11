@@ -1,0 +1,7 @@
+F:\BSCS-AI(6C)\PDC\Tasks\Test_2026\Test_2026\bin\Debug\Test_2026.exe.config
+F:\BSCS-AI(6C)\PDC\Tasks\Test_2026\Test_2026\bin\Debug\Test_2026.exe
+F:\BSCS-AI(6C)\PDC\Tasks\Test_2026\Test_2026\bin\Debug\Test_2026.pdb
+F:\BSCS-AI(6C)\PDC\Tasks\Test_2026\Test_2026\obj\Debug\Test_2026.csproj.AssemblyReference.cache
+F:\BSCS-AI(6C)\PDC\Tasks\Test_2026\Test_2026\obj\Debug\Test_2026.csproj.CoreCompileInputs.cache
+F:\BSCS-AI(6C)\PDC\Tasks\Test_2026\Test_2026\obj\Debug\Test_2026.exe
+F:\BSCS-AI(6C)\PDC\Tasks\Test_2026\Test_2026\obj\Debug\Test_2026.pdb

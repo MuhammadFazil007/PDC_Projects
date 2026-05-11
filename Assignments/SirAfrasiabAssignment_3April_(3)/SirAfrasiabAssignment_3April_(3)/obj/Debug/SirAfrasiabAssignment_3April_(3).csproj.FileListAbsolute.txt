@@ -1,0 +1,7 @@
+F:\BSCS-AI(6C)\PDC\Assignments\SirAfrasiabAssignment_3April_(3)\SirAfrasiabAssignment_3April_(3)\bin\Debug\SirAfrasiabAssignment_3April_(3).exe.config
+F:\BSCS-AI(6C)\PDC\Assignments\SirAfrasiabAssignment_3April_(3)\SirAfrasiabAssignment_3April_(3)\bin\Debug\SirAfrasiabAssignment_3April_(3).exe
+F:\BSCS-AI(6C)\PDC\Assignments\SirAfrasiabAssignment_3April_(3)\SirAfrasiabAssignment_3April_(3)\bin\Debug\SirAfrasiabAssignment_3April_(3).pdb
+F:\BSCS-AI(6C)\PDC\Assignments\SirAfrasiabAssignment_3April_(3)\SirAfrasiabAssignment_3April_(3)\obj\Debug\SirAfrasiabAssignment_3April_(3).csproj.AssemblyReference.cache
+F:\BSCS-AI(6C)\PDC\Assignments\SirAfrasiabAssignment_3April_(3)\SirAfrasiabAssignment_3April_(3)\obj\Debug\SirAfrasiabAssignment_3April_(3).csproj.CoreCompileInputs.cache
+F:\BSCS-AI(6C)\PDC\Assignments\SirAfrasiabAssignment_3April_(3)\SirAfrasiabAssignment_3April_(3)\obj\Debug\SirAfrasiabAssignment_3April_(3).exe
+F:\BSCS-AI(6C)\PDC\Assignments\SirAfrasiabAssignment_3April_(3)\SirAfrasiabAssignment_3April_(3)\obj\Debug\SirAfrasiabAssignment_3April_(3).pdb

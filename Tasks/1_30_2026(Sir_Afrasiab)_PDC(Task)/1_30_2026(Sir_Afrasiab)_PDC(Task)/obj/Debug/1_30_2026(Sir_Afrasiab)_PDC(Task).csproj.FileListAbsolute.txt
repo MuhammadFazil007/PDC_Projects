@@ -1,0 +1,7 @@
+F:\BSCS-AI(6C)\PDC\Tasks\1_30_2026(Sir_Afrasiab)_PDC(Task)\1_30_2026(Sir_Afrasiab)_PDC(Task)\bin\Debug\1_30_2026(Sir_Afrasiab)_PDC(Task).exe.config
+F:\BSCS-AI(6C)\PDC\Tasks\1_30_2026(Sir_Afrasiab)_PDC(Task)\1_30_2026(Sir_Afrasiab)_PDC(Task)\bin\Debug\1_30_2026(Sir_Afrasiab)_PDC(Task).exe
+F:\BSCS-AI(6C)\PDC\Tasks\1_30_2026(Sir_Afrasiab)_PDC(Task)\1_30_2026(Sir_Afrasiab)_PDC(Task)\bin\Debug\1_30_2026(Sir_Afrasiab)_PDC(Task).pdb
+F:\BSCS-AI(6C)\PDC\Tasks\1_30_2026(Sir_Afrasiab)_PDC(Task)\1_30_2026(Sir_Afrasiab)_PDC(Task)\obj\Debug\1_30_2026(Sir_Afrasiab)_PDC(Task).csproj.AssemblyReference.cache
+F:\BSCS-AI(6C)\PDC\Tasks\1_30_2026(Sir_Afrasiab)_PDC(Task)\1_30_2026(Sir_Afrasiab)_PDC(Task)\obj\Debug\1_30_2026(Sir_Afrasiab)_PDC(Task).csproj.CoreCompileInputs.cache
+F:\BSCS-AI(6C)\PDC\Tasks\1_30_2026(Sir_Afrasiab)_PDC(Task)\1_30_2026(Sir_Afrasiab)_PDC(Task)\obj\Debug\1_30_2026(Sir_Afrasiab)_PDC(Task).exe
+F:\BSCS-AI(6C)\PDC\Tasks\1_30_2026(Sir_Afrasiab)_PDC(Task)\1_30_2026(Sir_Afrasiab)_PDC(Task)\obj\Debug\1_30_2026(Sir_Afrasiab)_PDC(Task).pdb

@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\BSCS-AI(6C)\\PDC\\Assignments\\SirAfrasiabAssignment_3April_(3)\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AFF1AA15-B914-4B4C-BE9A-88026ACEC2DB}|SirAfrasiabAssignment_3April_(3)\\SirAfrasiabAssignment_3April_(3).csproj|f:\\bscs-ai(6c)\\pdc\\assignments\\sirafrasiabassignment_3april_(3)\\sirafrasiabassignment_3april_(3)\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AFF1AA15-B914-4B4C-BE9A-88026ACEC2DB}|SirAfrasiabAssignment_3April_(3)\\SirAfrasiabAssignment_3April_(3).csproj|solutionrelative:sirafrasiabassignment_3april_(3)\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\BSCS-AI(6C)\\PDC\\Assignments\\SirAfrasiabAssignment_3April_(3)\\SirAfrasiabAssignment_3April_(3)\\Program.cs",
+              "RelativeDocumentMoniker": "SirAfrasiabAssignment_3April_(3)\\Program.cs",
+              "ToolTip": "F:\\BSCS-AI(6C)\\PDC\\Assignments\\SirAfrasiabAssignment_3April_(3)\\SirAfrasiabAssignment_3April_(3)\\Program.cs*",
+              "RelativeToolTip": "SirAfrasiabAssignment_3April_(3)\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-03T09:26:08.515Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
